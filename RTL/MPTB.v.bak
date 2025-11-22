@@ -1,0 +1,27 @@
+`timescale 1 ns / 10 ps
+
+module MP_TB();
+
+reg clk;
+reg reset_n;
+reg keyboard;
+wire out;
+
+initial clk=1'b1;
+    always #10 clk = ~clk;
+initial begin
+			reset_n=0;
+			#15 reset_n=1;
+			end
+
+			
+			
+			
+MusicPlayer MusicPlayer_test(
+.clk_raw(clk),//50MHz
+.reset_n(reset_n),
+.keyboard(keyboard),//7-4 r0-r3 3-0 c0-c3
+.out(out)
+);
+
+endmodule

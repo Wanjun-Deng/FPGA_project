@@ -1,0 +1,5 @@
+moudle FreqSynth(
+input clk,//50MHz
+input [7:0]note,//音符编码
+output vib//音符音高
+);

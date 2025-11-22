@@ -1,0 +1,12 @@
+module scorereader(
+input clk,
+input [3:0]keybord,
+output reg [1:0]songchoose,
+output reg [5:0]timer,
+output reg [7:0]note
+
+);
+
+
+
+endmodule
